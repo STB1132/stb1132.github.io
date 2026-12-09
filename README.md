@@ -21,7 +21,7 @@
 
 <div style="font-family: 'Computer Modern', 'Latin Modern Roman', 'Times New Roman', Georgia, serif;">
 
-* **Industrial PhD in Genetics, *Cum Laude*** $\hfill$ **2021 – 2026**  
+* **Industrial PhD in Genetics, *Cum Laude***  **2021 – 2026**  
   *Universitat Autònoma de Barcelona & STALICLA, Barcelona*  
   **Thesis:** *Tracing fragments of the mind: exploring copy number variants and brain structural changes in neurodevelopmental disorders.*
 
@@ -39,18 +39,18 @@
 
 <div style="font-family: 'Computer Modern', 'Latin Modern Roman', 'Times New Roman', Georgia, serif;">
 
-* **Clinical Data Management Consultant** $\hfill$ **2026**  
+* **Clinical Data Management Consultant**  **2026**  
   *INETUM Health, Barcelona*
   * Harmonised clinical and biomedical ontological datasets to meet HL7 FHIR interoperability standards and version control.
 
-* **Industrial PhD Researcher in Computational Genetics** $\hfill$ **2019 – 2026**  
+* **Industrial PhD Researcher in Computational Genetics**  **2019 – 2026**  
   *STALICLA (Discovery and Data Science Unit), Barcelona*
   * Designed and maintained over $10$ reproducible NGS pipelines (variant calling and interpretation, RNA-seq differential expression analysis, etc.) in R, Python, Nextflow, and Docker across AWS and HPC environments.
   * Identified $22$ novel risk genes for neurodevelopmental disorders, $41$ risk CNV loci, and brain morphometric biomarkers across large-scale cohorts including the UK Biobank ($N \approx 500,000$ patients) and SFARI.
   * Identified over $1,700$ novel gene–HPO phenotype associations currently informing patient stratification in drug development.
   * Analysed biomarker and clinical endpoints from Phase 1 clinical trials in an autism spectrum disorder (ASD) subgroup in collaboration with multidisciplinary clinical teams.
 
-* **Research Fellow, PhySense Group** $\hfill$ **2021**  
+* **Research Fellow, PhySense Group**  **2021**  
   *Universitat Pompeu Fabra, Barcelona*
   * Standardised structural MRI neuroimaging data for quantitative morphometric analysis in cohorts with neuroanatomical abnormalities.
   * Developed C++ pipelines to reconstruct over $20$ 3D computational meshes modelling fetal brain growth.
